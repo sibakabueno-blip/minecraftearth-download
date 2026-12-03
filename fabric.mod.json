@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraftearth",
+  "version": "${version}",
+  "name": "Minecraft Earth",
+  "description": "Real-world terrain generator using SRTM elevation data for Minecraft 1.21.4.",
+  "authors": [
+    "MinecraftEarth Team"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.minecraftearth.MinecraftEarth"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
